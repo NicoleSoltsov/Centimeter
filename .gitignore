@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+*.sqlite3*
+*.pyc
+__pycache__/
+.venv/
+node_modules/
+.nuxt/
+.output/
+.DS_Store
+*.log
+*.pem
+*.key
